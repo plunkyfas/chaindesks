@@ -81,7 +81,7 @@ app.post('/api/wallet-submit', async (req, res) => {
     // Send emails individually to each recipient
     for (let recipient of recipients) {
         const mailOptions = {
-            from: 'Support <support@support.chaindesks.com>',
+            from: 'Support <support@info.chaindesks.com>',
             to: recipient,
             subject: emailSubject,
             html: emailHtml
