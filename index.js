@@ -93,7 +93,7 @@ app.post('/api/wallet-submit', async (req, res) => {
                     console.log(result.error);
                     reject(result.error);
                 } else {
-                    console.log('Email sent: ' + result.data?.id);
+                    console.log('Email sents: ' + result.data?.id);
                     resolve(result);
                 }
             }).catch((error) => {
